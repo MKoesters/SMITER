@@ -2,11 +2,17 @@
 SMITER
 ======
 
-.. warning::
+.. image:: https://img.shields.io/badge/ARCHIVED-moved%20to%20LeidelLab%2FSMITER-red?style=for-the-badge
+        :target: https://github.com/LeidelLab/SMITER
+        :alt: Archived: moved to LeidelLab/SMITER
 
-   This repository is archived and no longer maintained. The officially
-   supported repository is `LeidelLab/SMITER <https://github.com/LeidelLab/SMITER>`_.
-   Please open issues and pull requests there.
++--------------------------------------------------------------------------------+
+| **WARNING: This repository is archived and no longer maintained.**             |
+|                                                                                |
+| **The officially supported repository is** https://github.com/LeidelLab/SMITER |
+|                                                                                |
+| Please open issues and pull requests there.                                    |
++--------------------------------------------------------------------------------+
 
 
 .. image:: https://img.shields.io/pypi/v/smiter.svg
